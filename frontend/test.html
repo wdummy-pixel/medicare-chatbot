@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCare Widget Test</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 40px;
+        background: #f5f5f5;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background: #1a8cff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin: 5px;
+      }
+      button:hover {
+        background: #1a8cff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>MediCare Widget Test Page</h1>
+      <p>This page demonstrates the embedded chat widget.</p>
+
+      <div>
+        <h3>Test Controls:</h3>
+        <button onclick="window.MediCareWidget.open()">Open Widget</button>
+        <button onclick="window.MediCareWidget.close()">Close Widget</button>
+        <button onclick="window.MediCareWidget.toggle()">Toggle Widget</button>
+        <button onclick="sendTestMessage()">Send Test Message</button>
+      </div>
+
+      <div style="margin-top: 20px">
+        <h3>Configuration:</h3>
+        <p>Hospital ID: <code>test-hospital-123</code></p>
+        <p>API Key: <code>test-api-key-456</code></p>
+      </div>
+    </div>
+
+    <!-- Load widget loader with query params -->
+    <script src="http://localhost:5000/widget-loader.js?clinicId=test-clinic-123"></script>
+  </body>
+</html>
